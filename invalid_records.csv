@@ -1,0 +1,59 @@
+customer_id,transaction_id,customer_name,email,transaction_date,amount,quantity,status,category,discount_percentage,is_valid,validation_errors
+1003.0,TXN123458,Bob Johnson,bob@invalid,2024-01-17,75.25,2,completed,BOOKS,,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1004.0,TXN999999,Alice Williams,alice.williams@example.com,2024-01-18,1500000.0,5,cancelled,FURNITURE,5.5,False,amount: Value 1500000.0 above maximum 1000000
+1005.0,TXN123460,Charlie Brown,charlie@example.com,2024-01-15,299.99,0,completed,ELECTRONICS,20.0,False,quantity: Value 0.0 below minimum 1
+1006.0,,David Miller,david.miller@example.com,2024-01-20,150.0,2,processing,TOYS,10.0,False,"transaction_id: Required field is empty | status: Value not in allowed list: ['pending', 'completed', 'cancelled', 'refunded']"
+1007.0,TXN123462,Eve Davis,eve.davis@example.com,2024-01-21,-50.0,1,refunded,CLOTHING,,False,amount: Value -50.0 below minimum 0.01
+1008.0,TXN123463,Frank Moore,frank.moore@example,2024-01-22,89.99,3,completed,BOOKS,5.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1011.0,TXN123466,Isabel Thomas,isabel.thomas@example.com,invalid-date,300.0,4,completed,HOME,10.0,False,transaction_date: Invalid date format. Expected: %Y-%m-%d
+1012.0,TXN123467,Jack Jackson,jack.jackson@example.com,2024-01-26,abc,2,completed,ELECTRONICS,,False,amount: Invalid float value: abc
+1013.0,TXN123468,,laura.white@example.com,2024-01-27,450.0,1,completed,FURNITURE,7.5,False,customer_name: Required field is empty
+,TXN123469,Mike Harris,mike.harris@example.com,2024-01-28,125.0,3,completed,BOOKS,5.0,False,customer_id: Required field is empty
+1015.0,TXN123470,Nancy Martinez,nancy@company.co.uk,2024-01-29,899.99,1,pending,ELECTRONICS,105.0,False,discount_percentage: Value 105.0 above maximum 100
+1019.0,TXN123474,Rachel Lopez,rachel_lopez@example.com,2024-02-02,0.0,0,cancelled,SPORTS,0.0,False,amount: Value 0.0 below minimum 0.01 | quantity: Value 0.0 below minimum 1
+1021.0,INVALID,Tina Green,tina.green@example.com,2024-02-04,175.99,1,pending,HOME,5.0,False,transaction_id: Value doesn't match pattern: ^TXN[0-9]{6}$
+1022.0,TXN123477,Uma Patel,uma.patel@,2024-02-05,890.0,2,completed,FURNITURE,10.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1025.0,TXN123480,Xavier Brown,xavier.brown@example.com,2024-02-08,2500000.0,100,pending,FURNITURE,50.0,False,amount: Value 2500000.0 above maximum 1000000
+1026.0,TXN123481,Yolanda Scott,yolanda@example,2024-02-09,155.75,2,completed,CLOTHING,6.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1027.0,TXN123482,Zachary King,zachary.king@example.com,2024-02-10,-125.0,1,refunded,SPORTS,,False,amount: Value -125.0 below minimum 0.01
+1029.0,TXN123484,Brian Ward,brian.ward@example.com,2024-02-12,,2,pending,BOOKS,4.0,False,amount: Required field is empty
+1030.0,TXN123485,Carol Torres,carol.torres@example.com,2024-02-13,445.5,1,active,HOME,11.0,False,"status: Value not in allowed list: ['pending', 'completed', 'cancelled', 'refunded']"
+1033.0,TXN123488,Felix Gomez,felix@invalid-domain,2024-02-16,275.3,2,completed,CLOTHING,8.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1038.0,TXN123493,Karen Cook,karen.cook@,2024-02-20,425.0,2,pending,CLOTHING,7.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1044.0,TXN123499,Quinn Hughes,quinn@,2024-02-25,999.99,1,pending,ELECTRONICS,22.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1050.0,TXN123505,Wade Bennett,wade.bennett@,2024-03-02,1450.0,1,completed,ELECTRONICS,19.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1054.0,TXN123509,Adam Henderson,adam@invalid,2024-03-05,340.0,2,pending,ELECTRONICS,7.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1055.0,TXN123510,Bella Coleman,bella.coleman@example.com,2024-03-06,INVALID,1,completed,CLOTHING,5.0,False,amount: Invalid float value: INVALID
+1059.0,TXN123514,Faye Long,faye.long@,2024-03-10,285.75,2,completed,CLOTHING,6.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1060.0,TXN123515,Greg Patterson,greg.patterson@example.com,2024-03-11,-300.0,1,refunded,ELECTRONICS,,False,amount: Value -300.0 below minimum 0.01
+1062.0,TXN123517,Ivan Flores,ivan.flores@example.com,invalid,425.5,2,completed,BOOKS,7.0,False,transaction_date: Invalid date format. Expected: %Y-%m-%d
+1064.0,TXN123519,Kyle Butler,kyle@domain,2024-03-14,199.99,5,pending,BOOKS,4.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1067.0,TXN123522,Nina Gonzales,nina.gonzales@,2024-03-16,965.0,2,pending,ELECTRONICS,12.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1068.0,TXN123523,Owen Bryant,owen.bryant@example.com,2024-03-17,0.0,3,cancelled,CLOTHING,0.0,False,amount: Value 0.0 below minimum 0.01
+1070.0,TXN123525,Quincy Russell,quincy.russell@example.com,2024-03-19,10000000.0,1,pending,FURNITURE,200.0,False,amount: Value 10000000.0 above maximum 1000000 | discount_percentage: Value 200.0 above maximum 100
+1072.0,TXN123527,Steve Diaz,steve.diaz@invalid,2024-03-21,1150.0,1,completed,ELECTRONICS,18.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1074.0,TXN123529,,ursula.myers@example.com,2024-03-23,625.0,3,completed,HOME,11.0,False,customer_name: Required field is empty
+1076.0,TXN123531,Wanda Hamilton,wanda.hamilton@,2024-03-24,1575.0,1,pending,FURNITURE,20.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1079.0,TXN123534,Alan Wallace,alan.wallace@example.com,2024-03-27,-75.5,1,refunded,BOOKS,,False,amount: Value -75.5 below minimum 0.01
+1080.0,TXN123535,Betty Woods,betty.woods@example.com,invalid-date,450.0,2,completed,ELECTRONICS,9.0,False,transaction_date: Invalid date format. Expected: %Y-%m-%d
+1081.0,TXN123536,Chris Kennedy,chris@,2024-03-28,725.99,1,pending,FURNITURE,13.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1082.0,TXN123537,Donna Lane,donna.lane@example.com,2024-03-29,,3,completed,BOOKS,5.0,False,amount: Required field is empty
+1084.0,TXN123539,Faith Burns,faith.burns@invalid,2024-03-31,335.75,2,pending,CLOTHING,7.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1087.0,TXN123542,Ivan Curtis,ivan.curtis@,2024-04-03,1299.99,1,pending,ELECTRONICS,19.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1091.0,TXN123546,Marc Black,marc.black@invalid,2024-04-06,425.5,3,pending,ELECTRONICS,8.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1093.0,TXN123548,Otto Boyd,otto.boyd@,2024-04-08,1675.0,1,pending,FURNITURE,21.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1097.0,TXN123552,Sara Lloyd,sara.lloyd@,2024-04-11,1450.0,1,pending,ELECTRONICS,18.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1098.0,TXN123553,Todd Fisher,todd.fisher@example.com,2024-04-12,INVALID_AMOUNT,2,completed,CLOTHING,6.0,False,amount: Invalid float value: INVALID_AMOUNT
+1100.0,TXN123555,Vern Robertson,vern.robertson@invalid,2024-04-14,245.0,4,pending,BOOKS,5.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1102.0,TXN123557,Yara Perry,yara.perry@,2024-04-16,365.75,2,completed,CLOTHING,8.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1103.0,TXN123558,Zack Walsh,zack.walsh@example.com,invalid,625.0,3,pending,HOME,10.0,False,transaction_date: Invalid date format. Expected: %Y-%m-%d
+1106.0,TXN123561,Cara Rowe,cara.rowe@invalid,2024-04-19,440.5,2,pending,ELECTRONICS,9.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1107.0,TXN123562,Dave Grant,dave.grant@,2024-04-20,785.99,1,completed,CLOTHING,15.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1108.0,TXN123563,,elsa.klein@example.com,2024-04-21,155.0,5,completed,BOOKS,3.0,False,customer_name: Required field is empty
+1111.0,TXN123566,Hank Ellis,hank.ellis@,2024-04-23,99.99,8,completed,BOOKS,2.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1113.0,TXN123568,Josh Payne,josh.payne@invalid,2024-04-25,345.5,3,completed,CLOTHING,7.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1114.0,TXN123569,Kate Hogan,kate.hogan@example.com,2024-04-26,-200.0,1,refunded,BOOKS,,False,amount: Value -200.0 below minimum 0.01
+1115.0,TXN123570,Leon Berry,leon.berry@,2024-04-27,950.0,1,pending,FURNITURE,15.5,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+1116.0,TXN123571,Mary Webb,mary.webb@example.com,invalid-date,285.75,2,completed,ELECTRONICS,6.0,False,transaction_date: Invalid date format. Expected: %Y-%m-%d
+1117.0,TXN123572,Neal Day,neal.day@example.com,2024-04-28,,4,pending,BOOKS,8.0,False,amount: Required field is empty
+1118.0,TXN123573,Olga Walsh,olga.walsh@invalid,2024-04-29,1550.0,1,completed,ELECTRONICS,19.0,False,"email: Value doesn't match pattern: ^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
