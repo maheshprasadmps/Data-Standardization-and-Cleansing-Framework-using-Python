@@ -1,0 +1,87 @@
+{
+  "name": "Customer Data Schema",
+  "version": "1.0",
+  "description": "Schema for customer transaction data validation",
+  "remove_duplicates": true,
+  "unique_keys": ["customer_id", "transaction_id"],
+  "fields": [
+    {
+      "name": "customer_id",
+      "type": "integer",
+      "required": true,
+      "description": "Unique customer identifier",
+      "min": 1
+    },
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "required": true,
+      "description": "Unique transaction identifier",
+      "pattern": "^TXN[0-9]{6}$"
+    },
+    {
+      "name": "customer_name",
+      "type": "string",
+      "required": true,
+      "description": "Customer full name",
+      "transform": "title"
+    },
+    {
+      "name": "email",
+      "type": "string",
+      "required": true,
+      "description": "Customer email address",
+      "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+      "transform": "lowercase"
+    },
+    {
+      "name": "transaction_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of transaction",
+      "format": "%Y-%m-%d",
+      "output_format": "%Y-%m-%d"
+    },
+    {
+      "name": "amount",
+      "type": "float",
+      "required": true,
+      "description": "Transaction amount in USD",
+      "min": 0.01,
+      "max": 1000000,
+      "precision": 2
+    },
+    {
+      "name": "quantity",
+      "type": "integer",
+      "required": true,
+      "description": "Number of items",
+      "min": 1,
+      "max": 9999
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "required": true,
+      "description": "Transaction status",
+      "enum": ["pending", "completed", "cancelled", "refunded"],
+      "transform": "lowercase"
+    },
+    {
+      "name": "category",
+      "type": "string",
+      "required": false,
+      "description": "Product category",
+      "transform": "uppercase"
+    },
+    {
+      "name": "discount_percentage",
+      "type": "float",
+      "required": false,
+      "description": "Discount applied",
+      "min": 0,
+      "max": 100,
+      "precision": 2
+    }
+  ]
+}
